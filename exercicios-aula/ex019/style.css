@@ -1,0 +1,36 @@
+@charset "UTF-8";
+
+body {
+  background-color: #b17ae4;
+  font-family:
+    "Segoe UI", Tahoma, Geneva, Verdana, sans-serif, "Gill Sans MT", Calibri,
+    "Trebuchet MS", sans-serif;
+}
+
+#principal {
+  text-align: center;
+  background-color: #362545;
+  color: #fff;
+}
+
+h1 {
+  color: #362545;
+}
+
+h2 {
+  color: #553b6e;
+}
+
+.basico {
+  color: #426e3b;
+}
+.intermediario {
+  color: #6e6a3b;
+}
+.avancado {
+  color: #6e3b3b;
+}
+
+.destaque {
+  background-color: #6e593bb8;
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Links</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      a {
+        color: black;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      a:visited {
+        color: firebrick;
+      }
+
+      a:hover {
+        text-decoration: line-through;
+        color: blue;
+      }
+
+      a:active {
+        color: chartreuse;
+      }
+
+      .especial::before {
+        content: "♫";
+      }
+      .especial::after {
+        content: "♫";
+      }
+
+      .especial {
+        background-color: brown;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Personalizando Links</h1>
+    <ul>
+      <li>
+        <a
+          href="https://github.com/Crusius-luiza"
+          target="_blank"
+          rel="external"
+          >Meu GitHub</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://br.pinterest.com/luizacrusius/diy/"
+          target="_blank"
+          rel="external"
+          >Pasta do Pinterest</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://onlineomnichord.com"
+          target="_blank"
+          rel="external"
+          class="especial"
+          >Site Omnichord</a
+        >
+      </li>
+    </ul>
+  </body>
+</html>
